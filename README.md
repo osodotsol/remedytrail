@@ -7,7 +7,7 @@ review through to its corrective work and shows the evidence for each item. Reme
 the evidence that is available. It never certifies that a fix is verified: verification is always
 shown as **Not established**, and that decision stays with your team.
 
-[Judge guide](docs/JUDGE_GUIDE.md) · [Installation link](#links) ·
+[**▶ Demo video (YouTube)**](https://youtu.be/oORHGKSk4SI) · [Judge guide](docs/JUDGE_GUIDE.md) · [Installation link](#links) ·
 [Architecture](docs/ARCHITECTURE.md) · [Teamwork Graph integration](docs/TEAMWORK_GRAPH.md)
 
 ![RemedyTrail panel on a post-incident review: candidate incident, review completeness and remediation health](docs/assets/screenshots/rt-review-panel-completeness.png)
@@ -156,6 +156,7 @@ Both installations are on the same Jira site. No independent-tenant test has bee
 
 ## Links
 
+- **Demo video:** [RemedyTrail on YouTube](https://youtu.be/oORHGKSk4SI) (3 min 59 s)
 - **Installation link:** included in the Devpost submission's testing instructions (not published
   in this repository).
 

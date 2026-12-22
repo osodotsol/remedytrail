@@ -1,0 +1,60 @@
+# --- Dependencies and build output ---
+node_modules/
+dist/
+build/
+out/
+.forge/
+coverage/
+*.tsbuildinfo
+
+# --- Environment, credentials and keys (never commit) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+.npmrc
+
+# --- Local caches, logs and OS / editor files ---
+*.log
+npm-debug.log*
+.cache/
+.eslintcache
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+tmp/
+temp/
+
+# --- Video production workspace (nested Git repository, voice recordings, exports) ---
+video/
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.mp4
+*.mov
+*.webm
+*.srt
+
+# --- Internal sprint and submission planning (kept locally, not published) ---
+docs/SPRINT_PROGRESS.md
+docs/SUBMISSION_CHECKLIST.md
+docs/SUBMISSION_PACKAGE.md
+docs/SHARING_CHECKLIST.md
+docs/DEMO_SCRIPT.md
+docs/FEASIBILITY.md
+docs/internal/
+
+# --- Unredacted screenshots and private assets ---
+# Only redacted images under docs/assets/screenshots/ are published.
+docs/assets/originals/
+docs/assets/private/
+screenshots-raw/
+*.unredacted.*

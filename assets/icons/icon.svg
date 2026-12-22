@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" role="img" aria-label="RemedyTrail">
+  <title>RemedyTrail</title>
+  <!-- Rounded square in Atlassian blue so the glyph stays legible on light and dark Jira themes. -->
+  <rect width="32" height="32" rx="7" fill="#0C66E4"/>
+  <!-- Winding trail from the incident waypoint up to the verified-fix check. -->
+  <path d="M8 24.5c0-4.6 5.6-4.4 5.6-8.6" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="8" cy="24.5" r="2.3" fill="#85E0FF"/>
+  <path d="M12.6 15.6l4 4L25.4 10" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

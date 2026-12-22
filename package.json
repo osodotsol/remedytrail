@@ -1,0 +1,31 @@
+{
+  "name": "remedytrail",
+  "version": "0.1.0",
+  "private": true,
+  "description": "RemedyTrail - From incident lessons to verified fixes. Read-only Jira issue panel (Atlassian Forge).",
+  "license": "UNLICENSED",
+  "type": "module",
+  "dependencies": {
+    "@forge/api": "^8.6.1",
+    "@forge/bridge": "^7.5.1",
+    "@forge/react": "^12.6.2",
+    "@forge/resolver": "^2.0.2",
+    "react": "^18.3.1"
+  },
+  "devDependencies": {
+    "@forge/cli": "^16.2.0",
+    "@types/node": "^24.19.5",
+    "@types/react": "^18.3.33",
+    "typescript": "^7.1.2"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "typecheck": "tsc -p .",
+    "validate:manifest": "node scripts/validate-manifest.cjs",
+    "lint": "forge lint",
+    "check": "npm run validate:manifest && npm run typecheck && npm test"
+  }
+}

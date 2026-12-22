@@ -1,0 +1,42 @@
+modules:
+  jira:issuePanel:
+    - key: remedytrail-issue-panel
+      resource: main
+      resolver:
+        function: resolver
+      render: native
+      title: RemedyTrail
+      # RemedyTrail's own icon, bundled as the static resource `icons` (assets/icons/icon.svg).
+      # Forge resource-path syntax: resource:<resource key>;<path relative to that resource>.
+      icon: resource:icons;icon.svg
+  function:
+    - key: resolver
+      handler: index.handler
+resources:
+  - key: main
+    path: src/frontend/index.jsx
+  # Static, icon-only resource (not referenced by any module's `resource`), bundled as-is.
+  - key: icons
+    path: assets/icons
+app:
+  runtime:
+    name: nodejs24.x
+  id: ari:cloud:ecosystem::app/cc101ae0-bcb5-42ed-a732-45664f5ee261
+permissions:
+  # read:jira-work (classic, read-only): GET /rest/api/3/issue/{id} and POST /rest/api/3/search/jql,
+  # called as the current user. It is the only scope either endpoint requires (Jira OpenAPI spec).
+  # All Teamwork Graph scopes are read-only. A missing scope makes Teamwork Graph
+  # silently omit rows, so every object type the queries touch is listed.
+  # See docs/PERMISSIONS.md for the reason each scope is needed.
+  scopes:
+    - read:jira-work
+    - read:graph:issue:jira
+    - read:graph:issue-status:jira
+    - read:graph:user:atlassian
+    - read:graph:pull-request:external
+    - read:graph:commit:external
+    - read:graph:branch:external
+    - read:graph:build:external
+    - read:graph:deployment:external
+    - read:graph:repository:external
+    - read:graph:design:external

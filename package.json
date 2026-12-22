@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "description": "RemedyTrail - From incident lessons to verified fixes. Read-only Jira issue panel (Atlassian Forge).",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "type": "module",
   "dependencies": {
     "@forge/api": "^8.6.1",

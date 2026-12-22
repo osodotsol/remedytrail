@@ -213,5 +213,8 @@ types and sizes are discarded. Logs are sanitised and never contain response dat
 npm install && npm run check      # manifest validation + typecheck + 181 tests
 ```
 
-Built for Atlassian Codegeist 2026 (Apps for Software Teams). License: none chosen yet
-(`UNLICENSED`); all rights reserved.
+Built for Atlassian Codegeist 2026 (Apps for Software Teams).
+Released under the [MIT License](LICENSE). Copyright (c) 2026 Oti Samuel Osondu.
+
+<sub>Atlassian, Jira and Forge are trademarks of Atlassian. Screenshots show RemedyTrail running inside
+Jira Cloud; the Jira interface itself is not covered by this licence.</sub>
